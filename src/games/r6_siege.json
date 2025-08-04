@@ -1,0 +1,98 @@
+{
+  "weapons": {
+    "AK-12": {
+      "ms_per_shot": 70.58,
+      "bullet_amount": 30,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "SC3000K": {
+      "ms_per_shot": 75,
+      "bullet_amount": 30,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "M4": {
+      "ms_per_shot": 80,
+      "bullet_amount": 30,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "F2": {
+      "ms_per_shot": 61.22,
+      "bullet_amount": 25,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "R4-C": {
+      "ms_per_shot": 69.76,
+      "bullet_amount": 30,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "SMG-11": {
+      "ms_per_shot": 47.24,
+      "bullet_amount": 16,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "BEARING 9": {
+      "ms_per_shot": 54.54,
+      "bullet_amount": 25,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "C75 AUTO": {
+      "ms_per_shot": 60,
+      "bullet_amount": 35,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "MP7": {
+      "ms_per_shot": 66.67,
+      "bullet_amount": 30,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "P10 RONI": {
+      "ms_per_shot": 61.22,
+      "bullet_amount": 15,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    }
+  },
+  "attachments": {
+    "Compensator": {
+      "reduction_percent": [0.35, 0.0],
+      "centering_time_reduction_percent": 0
+    },
+    "Muzzle Brake": {
+      "reduction_percent": [0, 45],
+      "centering_time_reduction_percent": 45
+    },
+    "Flash Hider": {
+      "reduction_percent": [5, 37.5],
+      "centering_time_reduction_percent": 30
+    }
+  }
+}

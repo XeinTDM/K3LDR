@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="styles.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1" />
+    <title>K3LDR - Recorder</title>
+    <script type="module" src="main.js" defer></script>
+  </head>
+
+  <body>
+    <div id="game-selection" class="container">
+      <h1>Select Game</h1>
+      <div id="game-buttons"></div>
+    </div>
+    <div id="weapon-selection" class="container hidden">
+      <h2 id="selected-game-title"></h2>
+      <input type="text" id="weapon-search" placeholder="Search... (Ctrl+F)">
+      <div id="weapon-list"></div>
+      <button id="back-to-games" class="button" title="Back (Ctrl+B)">Back</button>
+    </div>
+    <div id="toast-container"></div>
+  </body>
+</html>

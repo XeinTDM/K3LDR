@@ -1,0 +1,164 @@
+{
+  "weapons": {
+    "Revolver": {
+      "ms_per_shot": 0,
+      "bullet_amount": 8,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "Thompson Submachine Gun": {
+      "ms_per_shot": 100,
+      "bullet_amount": 20,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "L96 Rifle": {
+      "ms_per_shot": 1500,
+      "bullet_amount": 5,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "M249": {
+      "ms_per_shot": 120,
+      "bullet_amount": 100,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "Custom SMG": {
+      "ms_per_shot": 100,
+      "bullet_amount": 24,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "MP5A4": {
+      "ms_per_shot": 100,
+      "bullet_amount": 30,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "Assault Rifle": {
+      "ms_per_shot": 133,
+      "bullet_amount": 30,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "Semi-Automatic Rifle": {
+      "ms_per_shot": 0,
+      "bullet_amount": 16,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "Semi-Automatic Pistol": {
+      "ms_per_shot": 0,
+      "bullet_amount": 10,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "Python Revolver": {
+      "ms_per_shot": 150,
+      "bullet_amount": 6,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "Bolt Action Rifle": {
+      "ms_per_shot": 0,
+      "bullet_amount": 5,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "M92 Pistol": {
+      "ms_per_shot": 100,
+      "bullet_amount": 15,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "LR-300 Assault Rifle": {
+      "ms_per_shot": 109,
+      "bullet_amount": 30,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "M39 Rifle": {
+      "ms_per_shot": 0,
+      "bullet_amount": 20,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "Multiple Grenade Launcher": {
+      "ms_per_shot": 0,
+      "bullet_amount": 6,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "SPAS-12 Shotgun": {
+      "ms_per_shot": 0,
+      "bullet_amount": 6,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "Nailgun": {
+      "ms_per_shot": 0,
+      "bullet_amount": 16,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "Waterpipe Shotgun": {
+      "ms_per_shot": 0,
+      "bullet_amount": 1,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "Pump Shotgun": {
+      "ms_per_shot": 0,
+      "bullet_amount": 6,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "Double Barrel Shotgun": {
+      "ms_per_shot": 0,
+      "bullet_amount": 6,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    }
+  }
+}

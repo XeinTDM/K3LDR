@@ -1,0 +1,236 @@
+{
+  "weapons": {
+    "HAVOC Rifle": {
+      "ms_per_shot": 89,
+      "bullet_amount": 32,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "VK-47 Flatline": {
+      "ms_per_shot": 100,
+      "bullet_amount": 20,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "Hemlok Burst AR": {
+      "ms_per_shot": 136,
+      "bullet_amount": 18,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "R-301 Carbine": {
+      "ms_per_shot": 74,
+      "bullet_amount": 18,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "Nemesis Burst AR": {
+      "ms_per_shot": 95,
+      "bullet_amount": 20,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "Alternator SMG": {
+      "ms_per_shot": 77,
+      "bullet_amount": 19,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "Prowler Burst PDW": {
+      "ms_per_shot": 118,
+      "bullet_amount": 20,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "R-99 SMG": {
+      "ms_per_shot": 56,
+      "bullet_amount": 17,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "Volt SMG": {
+      "ms_per_shot": 67,
+      "bullet_amount": 19,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "C.A.R. SMG": {
+      "ms_per_shot": 67,
+      "bullet_amount": 20,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "Devotion LMG": {
+      "ms_per_shot": 67,
+      "bullet_amount": 36,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "L-STAR EMG": {
+      "ms_per_shot": 83,
+      "bullet_amount": 20,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "M600 Spitfire": {
+      "ms_per_shot": 100,
+      "bullet_amount": 35,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "Rampage LMG": {
+      "ms_per_shot": 125,
+      "bullet_amount": 40,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "G7 Scout": {
+      "ms_per_shot": 250,
+      "bullet_amount": 10,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "Triple Take": {
+      "ms_per_shot": 800,
+      "bullet_amount": 8,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "30-30 Repeater": {
+      "ms_per_shot": 400,
+      "bullet_amount": 6,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "Bocek Compound Bow": {
+      "ms_per_shot": 800,
+      "bullet_amount": 1,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "Longbow DMR": {
+      "ms_per_shot": 714,
+      "bullet_amount": 6,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "Sentinel": {
+      "ms_per_shot": 1250,
+      "bullet_amount": 4,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "Charge Rifle": {
+      "ms_per_shot": 1000,
+      "bullet_amount": 4,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "Kraber .50-Cal Sniper": {
+      "ms_per_shot": 1667,
+      "bullet_amount": 4,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "EVA-8 Auto": {
+      "ms_per_shot": 455,
+      "bullet_amount": 8,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "Mastiff Shotgun": {
+      "ms_per_shot": 909,
+      "bullet_amount": 6,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "Mozambique Shotgun": {
+      "ms_per_shot": 500,
+      "bullet_amount": 4,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "Peacekeeper": {
+      "ms_per_shot": 1250,
+      "bullet_amount": 5,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "P2020": {
+      "ms_per_shot": 143,
+      "bullet_amount": 10,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "RE-45 Auto": {
+      "ms_per_shot": 67,
+      "bullet_amount": 16,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "Wingman": {
+      "ms_per_shot": 333,
+      "bullet_amount": 6,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    }
+  }
+}

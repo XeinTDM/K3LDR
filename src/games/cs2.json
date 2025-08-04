@@ -1,0 +1,276 @@
+{
+  "weapons": {
+    "CZ75-Auto": {
+      "ms_per_shot": 80,
+      "bullet_amount": 12,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "Desert Eagle": {
+      "ms_per_shot": 225,
+      "bullet_amount": 7,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "Dual Berettas": {
+      "ms_per_shot": 120,
+      "bullet_amount": 30,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "Five-SeveN": {
+      "ms_per_shot": 150,
+      "bullet_amount": 20,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "Glock-18": {
+      "ms_per_shot": 150,
+      "bullet_amount": 20,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "P2000": {
+      "ms_per_shot": 170,
+      "bullet_amount": 13,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "P250": {
+      "ms_per_shot": 150,
+      "bullet_amount": 13,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "R8 Revolver": {
+      "ms_per_shot": 706,
+      "bullet_amount": 8,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "Tec-9": {
+      "ms_per_shot": 120,
+      "bullet_amount": 18,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "USP-S": {
+      "ms_per_shot": 171,
+      "bullet_amount": 12,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "MAC-10": {
+      "ms_per_shot": 75,
+      "bullet_amount": 30,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "MP5-SD": {
+      "ms_per_shot": 80,
+      "bullet_amount": 30,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "MP7": {
+      "ms_per_shot": 80,
+      "bullet_amount": 30,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "MP9": {
+      "ms_per_shot": 75,
+      "bullet_amount": 30,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "P90": {
+      "ms_per_shot": 75,
+      "bullet_amount": 50,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "PP-Bizon": {
+      "ms_per_shot": 100,
+      "bullet_amount": 64,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "UMP-45": {
+      "ms_per_shot": 100,
+      "bullet_amount": 25,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "AK-47": {
+      "ms_per_shot": 100,
+      "bullet_amount": 30,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "AUG": {
+      "ms_per_shot": 90,
+      "bullet_amount": 30,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "AWP": {
+      "ms_per_shot": 1455,
+      "bullet_amount": 5,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "FAMAS": {
+      "ms_per_shot": 90,
+      "bullet_amount": 25,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "G3SG1": {
+      "ms_per_shot": 240,
+      "bullet_amount": 20,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "Galil AR": {
+      "ms_per_shot": 90,
+      "bullet_amount": 35,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "M4A1-S": {
+      "ms_per_shot": 100,
+      "bullet_amount": 20,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "M4A4": {
+      "ms_per_shot": 90,
+      "bullet_amount": 30,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "SCAR-20": {
+      "ms_per_shot": 240,
+      "bullet_amount": 20,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "SG 553": {
+      "ms_per_shot": 90,
+      "bullet_amount": 30,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "SSG 08": {
+      "ms_per_shot": 1250,
+      "bullet_amount": 10,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "MAG-7": {
+      "ms_per_shot": 850,
+      "bullet_amount": 5,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "M249": {
+      "ms_per_shot": 80,
+      "bullet_amount": 100,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "Negev": {
+      "ms_per_shot": 75,
+      "bullet_amount": 150,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "Nova": {
+      "ms_per_shot": 880,
+      "bullet_amount": 8,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "Sawed-Off": {
+      "ms_per_shot": 850,
+      "bullet_amount": 7,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "XM1014": {
+      "ms_per_shot": 350,
+      "bullet_amount": 7,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    }
+  }
+}

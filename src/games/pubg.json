@@ -1,0 +1,388 @@
+{
+  "weapons": {
+    "M416": {
+      "ms_per_shot": 85,
+      "bullet_amount": 30,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "SCAR-L": {
+      "ms_per_shot": 96,
+      "bullet_amount": 30,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "AKM": {
+      "ms_per_shot": 100,
+      "bullet_amount": 30,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "AUG A3": {
+      "ms_per_shot": 86,
+      "bullet_amount": 30,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "Beryl M762": {
+      "ms_per_shot": 86,
+      "bullet_amount": 30,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "G36C": {
+      "ms_per_shot": 86,
+      "bullet_amount": 30,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "QBZ95": {
+      "ms_per_shot": 92,
+      "bullet_amount": 30,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "Groza": {
+      "ms_per_shot": 80,
+      "bullet_amount": 30,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "M16A4": {
+      "ms_per_shot": 75,
+      "bullet_amount": 30,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "ACE32": {
+      "ms_per_shot": 88,
+      "bullet_amount": 30,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "Mk47 Mutant": {
+      "ms_per_shot": 100,
+      "bullet_amount": 30,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "Micro UZI": {
+      "ms_per_shot": 48,
+      "bullet_amount": 25,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "MP5K": {
+      "ms_per_shot": 67,
+      "bullet_amount": 30,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "Vector": {
+      "ms_per_shot": 55,
+      "bullet_amount": 19,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "UMP45": {
+      "ms_per_shot": 90,
+      "bullet_amount": 25,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "PP-19 Bizon": {
+      "ms_per_shot": 86,
+      "bullet_amount": 53,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "Tommy Gun": {
+      "ms_per_shot": 80,
+      "bullet_amount": 30,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "P90": {
+      "ms_per_shot": 75,
+      "bullet_amount": 50,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "Mini14": {
+      "ms_per_shot": 100,
+      "bullet_amount": 20,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "Mk12": {
+      "ms_per_shot": 100,
+      "bullet_amount": 20,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "SLR": {
+      "ms_per_shot": 100,
+      "bullet_amount": 10,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "SKS": {
+      "ms_per_shot": 90,
+      "bullet_amount": 10,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "QBU": {
+      "ms_per_shot": 100,
+      "bullet_amount": 10,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "Mk14 EBR": {
+      "ms_per_shot": 90,
+      "bullet_amount": 10,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "VSS": {
+      "ms_per_shot": 86,
+      "bullet_amount": 10,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "Dragunov": {
+      "ms_per_shot": 330,
+      "bullet_amount": 10,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "AWM": {
+      "ms_per_shot": 1850,
+      "bullet_amount": 5,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "Kar98k": {
+      "ms_per_shot": 1900,
+      "bullet_amount": 5,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "M24": {
+      "ms_per_shot": 1800,
+      "bullet_amount": 5,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "Mosin Nagant": {
+      "ms_per_shot": 1900,
+      "bullet_amount": 5,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "Win94": {
+      "ms_per_shot": 60,
+      "bullet_amount": 8,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "Lynx AMR": {
+      "ms_per_shot": 700,
+      "bullet_amount": 5,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "S12K": {
+      "ms_per_shot": 250,
+      "bullet_amount": 5,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "S1897": {
+      "ms_per_shot": 750,
+      "bullet_amount": 5,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "S686": {
+      "ms_per_shot": 200,
+      "bullet_amount": 2,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "DBS": {
+      "ms_per_shot": 500,
+      "bullet_amount": 14,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "O12": {
+      "ms_per_shot": 125,
+      "bullet_amount": 10,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "Sawed-off": {
+      "ms_per_shot": 500,
+      "bullet_amount": 2,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "DP-28": {
+      "ms_per_shot": 109,
+      "bullet_amount": 47,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "M249": {
+      "ms_per_shot": 75,
+      "bullet_amount": 75,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "MG3": {
+      "ms_per_shot": 60,
+      "bullet_amount": 75,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "P1911": {
+      "ms_per_shot": 120,
+      "bullet_amount": 7,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "P92": {
+      "ms_per_shot": 90,
+      "bullet_amount": 15,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "R1895": {
+      "ms_per_shot": 400,
+      "bullet_amount": 7,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "R45": {
+      "ms_per_shot": 250,
+      "bullet_amount": 6,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "Deagle": {
+      "ms_per_shot": 150,
+      "bullet_amount": 7,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "P18C": {
+      "ms_per_shot": 60,
+      "bullet_amount": 17,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    },
+    "Crossbow": {
+      "ms_per_shot": 3800,
+      "bullet_amount": 1,
+      "scaling_factor": 1.0,
+      "reload_timeout": 300,
+      "jitter": [5, 5],
+      "pattern": []
+    }
+  }
+}
